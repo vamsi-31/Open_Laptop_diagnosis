@@ -1,0 +1,10 @@
+# ============================================
+# ZenDiag — Generated Artifacts (gitignored)
+# ============================================
+
+# Per-run diagnostic output folders
+runs/
+
+# Auto-generated project documentation
+project.md
+current_status.md
